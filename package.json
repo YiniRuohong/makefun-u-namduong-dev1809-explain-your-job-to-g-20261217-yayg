@@ -1,0 +1,15 @@
+{
+  "name": "u-namduong-dev1809-explain-your-job-to-grandma-in-one",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MakeFun entry: one sentence, at most 25 words, explaining a modern job to Grandma so she both understands it and laughs.",
+  "license": "MIT",
+  "scripts": {
+    "start": "bun main.ts",
+    "start:node": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
